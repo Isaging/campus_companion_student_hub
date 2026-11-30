@@ -61,7 +61,7 @@ flutter:
 
   # Member 3: local image used by CompanionInfoDialog.
   assets:
-    - assets/ilovecvsu.jpg
+    - assets/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

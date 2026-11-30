@@ -12,7 +12,7 @@ class StudentProfileSection extends StatelessWidget {
     // Update these default values with your own details if needed.
     this.name = 'Mike Angelo A. Metillo',
     this.age = '20',
-    this.courseYearSection = 'BSCS 2-1',
+    this.courseYearSection = 'BSCS 3-1',
     this.aboutMe =
         'A Cavite State University student passionate about mobile app '
         'development, clean UI design, and building helpful tools for '
@@ -59,9 +59,11 @@ class StudentProfileSection extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: 24,
-                  backgroundColor: colorScheme.primaryContainer,
-                  foregroundColor: colorScheme.onPrimaryContainer,
-                  child: const Icon(Icons.person),
+                  child: ClipOval(
+                    child: Image.asset(
+                      'assets/pusa.jpg'
+                    ),
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
