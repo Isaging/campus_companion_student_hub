@@ -23,10 +23,11 @@ class CompanionInfoDialog extends StatelessWidget {
               ClipRRect(
                 borderRadius: BorderRadius.circular(12),
                 child: Image.asset(
-                  'assets/campus_companion.png',
-                  width: 180,
-                  height: 180,
-                  fit: BoxFit.cover,
+                  'assets/ilovecvsu.jpg',
+                  width: 240,
+                  height: 160,
+                  // Contain keeps the whole CVSU sign visible (wide photo).
+                  fit: BoxFit.contain,
                 ),
               ),
               const SizedBox(height: 16),
