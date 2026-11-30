@@ -10,11 +10,9 @@ DCIT 26 Midterm Practical Exam — Cavite State University
 
 | Member | Name | Student number | Role |
 |---|---|---|---|
-| 1 | Alvarez, Joyce | `<student number>` | Main screen & structure |
-| 2 | Ronario, Johann Carl | `<student number>` | Profile and Quick List |
-| 3 | Metillo, Mike Angelo A. | `<student number>` | About dialog, assets & docs |
-
-> TODO: fill in the three student numbers before submission.
+| 1 | Alvarez, Joyce | 202402770 | Main screen & structure |
+| 2 | Ronario, Johann Carl | 202402963 | Profile and Quick List |
+| 3 | Metillo, Mike Angelo A. | 202405033 | About dialog, assets & docs |
 
 ## Individual contribution map
 
@@ -36,7 +34,7 @@ DCIT 26 Midterm Practical Exam — Cavite State University
 ### Angelo — About dialog, assets & docs (`companion_info_dialog.dart`, `assets/`, `README.md`)
 
 - Separate reusable dialog widget: centered image, long scrollable text, Close button at the bottom
-- Image from `assets/` (declared in `pubspec.yaml`) — no network dependency
+- Images from `assets/` (`ilovecvsu.jpg` for the dialog, `pusa.jpg` for the profile avatar), declared in `pubspec.yaml` — no network dependency
 - README with group name, roster, per-member files, and run instructions
 - Builds the final ZIP: `DCIT26_MIDTERM_CAMPUS_COMPANION_<GROUPNAME>.zip`
 
@@ -51,7 +49,8 @@ campus_companion_student_hub/
 │   ├── quick_list_section.dart      (Johanne)
 │   └── companion_info_dialog.dart   (Angelo)
 ├── assets/
-│   └── ilovecvsu.jpg                (Angelo)
+│   ├── ilovecvsu.jpg                (Angelo) — About dialog image
+│   └── pusa.jpg                     (Angelo) — profile avatar
 ├── android/
 ├── pubspec.yaml
 ├── pubspec.lock
